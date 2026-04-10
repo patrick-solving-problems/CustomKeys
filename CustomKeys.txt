@@ -2036,7 +2036,7 @@ Researchhotkey=W
 Researchtip=[|cff81BAFFW|r] Learn Tidebringer - [|cffffcc00Level 422284080|r]
 
 [A141]
-Hotkey=R
+Hotkey=G
 Position=3,0
 Tip=(|cffffcc00R|r)  Glyph of Fortification
 
